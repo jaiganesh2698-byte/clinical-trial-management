@@ -66,9 +66,3 @@ Then run the same `schema.sql` on that server (minor syntax tweaks may be needed
 - `com.ctms.repository` — JDBC repositories (CRUD-style operations)
 - `com.ctms.model` — immutable records for domain entities
 - `com.ctms.CtmsApplication` — interactive console menu
-
-## Submission checklist (faculty)
-
-- Source: `src/main/java/`, schema `src/main/resources/schema.sql`, build `pom.xml` or `run.sh`
-- Evidence of execution: `docs/images/image.png`, `image2.png`, `image3.png`, plus transcript `docs/sample_output.txt` if included
-- Optional: short report describing entities, JDBC layer, and how to run the program
