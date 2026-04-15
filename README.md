@@ -4,21 +4,21 @@
 
 ## Output (screenshots)
 
-The images below were generated from a **scripted demo session** (same input as in `scripts/generate_readme_images.py`). The raw console transcript is saved in [`docs/sample_output.txt`](docs/sample_output.txt) for reports or verification.
+Terminal captures from running **`./run.sh`** on this project. Plain-text transcript for reports is also in [`docs/sample_output.txt`](docs/sample_output.txt) (from the optional generator script).
 
-**Full sample session**
+**Visits: list for participant and mark completed**
 
-![Full console output — CTMS demo session](docs/images/terminal-output-full.png)
+![CTMS: list visits and mark visit completed](docs/images/image2.png)
 
-**Trial, site, and investigator (JDBC inserts)**
+**Register trial (menu and trial details)**
 
-![Register trial, add site, add investigator](docs/images/output-trial-site-investigator.png)
+![CTMS: register trial example](docs/images/image3.png)
 
-**Participant enrollment, visits, and listings**
+**List trials and register another trial**
 
-![Enroll participant, schedule visit, list data](docs/images/output-participants-visits.png)
+![CTMS: list trials and trial registration](docs/images/image.png)
 
-To regenerate screenshots after changing the app, install [Pillow](https://pypi.org/project/Pillow/) and run from this folder:
+To regenerate **additional** terminal-style PNGs (optional; does not replace `image.png` / `image2.png` / `image3.png` unless you overwrite them), install [Pillow](https://pypi.org/project/Pillow/) and run from this folder:
 
 ```bash
 pip install -r requirements-docs.txt
@@ -70,5 +70,5 @@ Then run the same `schema.sql` on that server (minor syntax tweaks may be needed
 ## Submission checklist (faculty)
 
 - Source: `src/main/java/`, schema `src/main/resources/schema.sql`, build `pom.xml` or `run.sh`
-- Evidence of execution: screenshots in `docs/images/` and transcript `docs/sample_output.txt`
+- Evidence of execution: `docs/images/image.png`, `image2.png`, `image3.png`, plus transcript `docs/sample_output.txt` if included
 - Optional: short report describing entities, JDBC layer, and how to run the program
