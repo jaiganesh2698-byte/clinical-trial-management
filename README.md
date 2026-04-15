@@ -1,6 +1,31 @@
 # Clinical Trial Management System (JDBC)
 
-Java 17 application that manages trials, sites, investigators, participants, and visit schedules using **JDBC** against an embedded **H2** file database (relational DBMS). The SQL schema in `src/main/resources/schema.sql` uses standard DDL so you can adapt it to PostgreSQL or MySQL by changing the JDBC URL and driver.
+**College project — faculty submission.** Java 17 application that manages clinical trials, sites, investigators, participants, and visit schedules using **JDBC** against a relational **H2** database (embedded file by default; optional in-memory URL for demos). The SQL schema in `src/main/resources/schema.sql` uses portable DDL so you can adapt it to PostgreSQL or MySQL by changing the JDBC URL and driver.
+
+## Output (screenshots)
+
+The images below were generated from a **scripted demo session** (same input as in `scripts/generate_readme_images.py`). The raw console transcript is saved in [`docs/sample_output.txt`](docs/sample_output.txt) for reports or verification.
+
+**Full sample session**
+
+![Full console output — CTMS demo session](docs/images/terminal-output-full.png)
+
+**Trial, site, and investigator (JDBC inserts)**
+
+![Register trial, add site, add investigator](docs/images/output-trial-site-investigator.png)
+
+**Participant enrollment, visits, and listings**
+
+![Enroll participant, schedule visit, list data](docs/images/output-participants-visits.png)
+
+To regenerate screenshots after changing the app, install [Pillow](https://pypi.org/project/Pillow/) and run from this folder:
+
+```bash
+pip install -r requirements-docs.txt
+python3 scripts/generate_readme_images.py
+```
+
+The script runs `./run.sh` with `CTMS_JDBC_URL=jdbc:h2:mem:readme_capture;DB_CLOSE_DELAY=-1` so the demo does not modify your local `./data/` database.
 
 ## Run (no Maven)
 
@@ -26,6 +51,13 @@ Edit `src/main/resources/application.properties` to point at another DBMS, for e
 - **PostgreSQL:** `jdbc:postgresql://localhost:5432/ctms` and add the PostgreSQL JDBC driver to `pom.xml`.
 - **MySQL:** `jdbc:mysql://localhost:3306/ctms` and add the MySQL connector.
 
+For automated tests or one-off demos without touching the file database, you can override the URL with an environment variable (see `com.ctms.config.JdbcConfig`):
+
+```bash
+export CTMS_JDBC_URL='jdbc:h2:mem:demo;DB_CLOSE_DELAY=-1'
+./run.sh
+```
+
 Then run the same `schema.sql` on that server (minor syntax tweaks may be needed per vendor).
 
 ## Project layout
@@ -34,3 +66,9 @@ Then run the same `schema.sql` on that server (minor syntax tweaks may be needed
 - `com.ctms.repository` — JDBC repositories (CRUD-style operations)
 - `com.ctms.model` — immutable records for domain entities
 - `com.ctms.CtmsApplication` — interactive console menu
+
+## Submission checklist (faculty)
+
+- Source: `src/main/java/`, schema `src/main/resources/schema.sql`, build `pom.xml` or `run.sh`
+- Evidence of execution: screenshots in `docs/images/` and transcript `docs/sample_output.txt`
+- Optional: short report describing entities, JDBC layer, and how to run the program

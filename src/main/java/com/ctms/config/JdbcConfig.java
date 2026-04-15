@@ -17,6 +17,13 @@ public final class JdbcConfig {
     }
 
     public static JdbcConfig load() {
+        String envUrl = System.getenv("CTMS_JDBC_URL");
+        if (envUrl != null && !envUrl.isBlank()) {
+            String user = System.getenv().getOrDefault("CTMS_JDBC_USER", "sa");
+            String password = System.getenv().getOrDefault("CTMS_JDBC_PASSWORD", "");
+            return new JdbcConfig(envUrl.trim(), user, password);
+        }
+
         Properties p = new Properties();
         try (InputStream in = JdbcConfig.class.getClassLoader().getResourceAsStream("application.properties")) {
             if (in == null) {

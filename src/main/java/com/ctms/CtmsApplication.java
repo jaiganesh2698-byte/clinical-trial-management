@@ -55,7 +55,7 @@ public final class CtmsApplication {
         this.participants = new ParticipantRepository(ds);
         this.visits = new VisitRepository(ds);
 
-        System.out.println("Clinical Trial Management System (JDBC / H2 file DB)");
+        System.out.println("Clinical Trial Management System (JDBC, H2 database engine)");
         menuLoop();
     }
 

@@ -1,0 +1,235 @@
+Clinical Trial Management System (JDBC, H2 database engine)
+
+--- Main menu ---
+1) List trials
+2) Register trial
+3) Update trial status
+4) List sites for a trial
+5) Add site
+6) Add investigator to site
+7) List investigators at site
+8) Enroll participant
+9) List participants for trial
+10) Update participant status
+11) Schedule visit
+12) List visits for participant
+13) Mark visit completed
+0) Exit
+Choice: 
+Protocol number: Title: Phase (e.g. Phase II): Status (PLANNED, ACTIVE, COMPLETED, SUSPENDED): Start date (yyyy-MM-dd or empty): End date (yyyy-MM-dd or empty): Created trial id=1
+
+--- Main menu ---
+1) List trials
+2) Register trial
+3) Update trial status
+4) List sites for a trial
+5) Add site
+6) Add investigator to site
+7) List investigators at site
+8) Enroll participant
+9) List participants for trial
+10) Update participant status
+11) Schedule visit
+12) List visits for participant
+13) Mark visit completed
+0) Exit
+Choice: 
+Trial id: Site name: Country: Created site id=1
+
+--- Main menu ---
+1) List trials
+2) Register trial
+3) Update trial status
+4) List sites for a trial
+5) Add site
+6) Add investigator to site
+7) List investigators at site
+8) Enroll participant
+9) List participants for trial
+10) Update participant status
+11) Schedule visit
+12) List visits for participant
+13) Mark visit completed
+0) Exit
+Choice: 
+Site id: Full name: Email: Created investigator id=1
+
+--- Main menu ---
+1) List trials
+2) Register trial
+3) Update trial status
+4) List sites for a trial
+5) Add site
+6) Add investigator to site
+7) List investigators at site
+8) Enroll participant
+9) List participants for trial
+10) Update participant status
+11) Schedule visit
+12) List visits for participant
+13) Mark visit completed
+0) Exit
+Choice: 
+Trial id: Site id: Subject code (unique per trial): Enrollment date (yyyy-MM-dd or empty): Status (e.g. SCREENING, ENROLLED): Created participant id=1
+
+--- Main menu ---
+1) List trials
+2) Register trial
+3) Update trial status
+4) List sites for a trial
+5) Add site
+6) Add investigator to site
+7) List investigators at site
+8) Enroll participant
+9) List participants for trial
+10) Update participant status
+11) Schedule visit
+12) List visits for participant
+13) Mark visit completed
+0) Exit
+Choice: 
+Participant id: Visit label (e.g. Screening, Day 28): Scheduled date (yyyy-MM-dd or empty): Notes (optional): Scheduled visit id=1
+
+--- Main menu ---
+1) List trials
+2) Register trial
+3) Update trial status
+4) List sites for a trial
+5) Add site
+6) Add investigator to site
+7) List investigators at site
+8) Enroll participant
+9) List participants for trial
+10) Update participant status
+11) Schedule visit
+12) List visits for participant
+13) Mark visit completed
+0) Exit
+Choice: 
+Trial[id=1, protocolNumber=NCT-2026-DEMO-001, title=Adjuvant therapy safety study (demo), phase=Phase II, status=ACTIVE, startDate=2026-01-15, endDate=null]
+
+--- Main menu ---
+1) List trials
+2) Register trial
+3) Update trial status
+4) List sites for a trial
+5) Add site
+6) Add investigator to site
+7) List investigators at site
+8) Enroll participant
+9) List participants for trial
+10) Update participant status
+11) Schedule visit
+12) List visits for participant
+13) Mark visit completed
+0) Exit
+Choice: 
+Trial id: Site[id=1, trialId=1, name=City Teaching Hospital, country=India]
+
+--- Main menu ---
+1) List trials
+2) Register trial
+3) Update trial status
+4) List sites for a trial
+5) Add site
+6) Add investigator to site
+7) List investigators at site
+8) Enroll participant
+9) List participants for trial
+10) Update participant status
+11) Schedule visit
+12) List visits for participant
+13) Mark visit completed
+0) Exit
+Choice: 
+Site id: Investigator[id=1, siteId=1, fullName=Dr. Ananya Rao, email=ananya.rao@campus.edu]
+
+--- Main menu ---
+1) List trials
+2) Register trial
+3) Update trial status
+4) List sites for a trial
+5) Add site
+6) Add investigator to site
+7) List investigators at site
+8) Enroll participant
+9) List participants for trial
+10) Update participant status
+11) Schedule visit
+12) List visits for participant
+13) Mark visit completed
+0) Exit
+Choice: 
+Trial id: Participant[id=1, trialId=1, siteId=1, subjectCode=SUB-001, enrollmentDate=2026-02-01, status=ENROLLED]
+
+--- Main menu ---
+1) List trials
+2) Register trial
+3) Update trial status
+4) List sites for a trial
+5) Add site
+6) Add investigator to site
+7) List investigators at site
+8) Enroll participant
+9) List participants for trial
+10) Update participant status
+11) Schedule visit
+12) List visits for participant
+13) Mark visit completed
+0) Exit
+Choice: 
+Participant id: VisitSchedule[id=1, participantId=1, visitLabel=Screening, scheduledDate=2026-02-05, completedDate=null, notes=Vitals and screening labs]
+
+--- Main menu ---
+1) List trials
+2) Register trial
+3) Update trial status
+4) List sites for a trial
+5) Add site
+6) Add investigator to site
+7) List investigators at site
+8) Enroll participant
+9) List participants for trial
+10) Update participant status
+11) Schedule visit
+12) List visits for participant
+13) Mark visit completed
+0) Exit
+Choice: 
+Visit id: Completed date (yyyy-MM-dd): Updated rows: 1
+
+--- Main menu ---
+1) List trials
+2) Register trial
+3) Update trial status
+4) List sites for a trial
+5) Add site
+6) Add investigator to site
+7) List investigators at site
+8) Enroll participant
+9) List participants for trial
+10) Update participant status
+11) Schedule visit
+12) List visits for participant
+13) Mark visit completed
+0) Exit
+Choice: 
+Participant id: VisitSchedule[id=1, participantId=1, visitLabel=Screening, scheduledDate=2026-02-05, completedDate=2026-02-05, notes=Vitals and screening labs]
+
+--- Main menu ---
+1) List trials
+2) Register trial
+3) Update trial status
+4) List sites for a trial
+5) Add site
+6) Add investigator to site
+7) List investigators at site
+8) Enroll participant
+9) List participants for trial
+10) Update participant status
+11) Schedule visit
+12) List visits for participant
+13) Mark visit completed
+0) Exit
+Choice: 
+Goodbye.
