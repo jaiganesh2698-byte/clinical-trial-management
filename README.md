@@ -67,8 +67,3 @@ Then run the same `schema.sql` on that server (minor syntax tweaks may be needed
 - `com.ctms.model` — immutable records for domain entities
 - `com.ctms.CtmsApplication` — interactive console menu
 
-## Submission checklist (faculty)
-
-- Source: `src/main/java/`, schema `src/main/resources/schema.sql`, build `pom.xml` or `run.sh`
-- Evidence of execution: screenshots in `docs/images/` and transcript `docs/sample_output.txt`
-- Optional: short report describing entities, JDBC layer, and how to run the program
